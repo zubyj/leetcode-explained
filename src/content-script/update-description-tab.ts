@@ -295,7 +295,7 @@ function loadCompanyTags(problemTitle: string, companyTagContainer: HTMLElement)
             });
 
             const icon = document.createElement('img');
-            icon.src = `https://logo.clearbit.com/${company.name.toLowerCase().replace(/\s/g, '')}.com`;
+            icon.src = `https://img.loadlogo.com/${company.name.toLowerCase().replace(/\s/g, '')}.com`;
             icon.style.width = '14px';
             icon.style.height = '14px';
             button.appendChild(icon);

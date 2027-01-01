@@ -47,7 +47,7 @@ function addNavbarLinks() {
         button.style.justifyContent = 'center';
 
         const icon = document.createElement('img');
-        icon.src = `https://logo.clearbit.com/${company.toLowerCase().replace(/\s/g, '')}.com`;
+        icon.src = `https://img.loadlogo.com/${company.toLowerCase().replace(/\s/g, '')}.com`;
         icon.style.height = '20px';
         icon.style.width = '20px';
         icon.style.marginRight = '20px';
